@@ -6,6 +6,13 @@ This changelog tracks Mémoire itself: every version, commit, and architectural 
 
 ---
 
+## v2.8.0-beta.3 — 2026-12-23 — Prepared, not yet published
+
+Prepared for npm `next`; `latest` remains 2.7.9. This entry records the prepared source only and will be updated after verified publication.
+
+- Security dependency bumps: vite 6.4.5 in examples (critical advisory), hono 4.13.18, @hono/node-server 2.1.6, fast-uri 3.1.9, ip-address 10.7.5.
+- Held for separate review: tar 8, zod 4, and MCP SDK 1.32 (breaking majors / pending CI diagnosis).
+
 ## v2.8.0-beta.2 — 2026-09-08 — Published beta
 
 Published to npm `next`; `latest` remains 2.7.9. The [immutable beta2 release record](release-artifacts/npm/2.8.0-beta.2.release.json) binds source `51f8fb64570fd6c613244432b15fd6ea19450329` to the actual publication, signatures, provenance and SBOM. Beta1’s immutable npm bytes, record and tag are preserved.
